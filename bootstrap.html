@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.2/examples/sidebars/">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  
+  <body>
+    
+      <!--Navbar Starts-->
+      <div class="content" id="content">
+        <nav class="navbar navbar-expand-lg bg-light">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#"><i class="bi bi-filter"></i></a>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#">Portfolio</a>
+                </li>
+                <div class="search-container d-none d-lg-block ms-4">
+                  <div class="position-relative">
+                    <input type="text" class="form-control search-input rounded-pill" placeholder="Search"
+                      style="width: 500px;">
+                    <button class="search-btn" type="button">
+                      <i class="bi bi-search"></i>
+                    </button>
+                  </div>
+                </div>
+              </ul>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+              aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 right-icons">
+              <li class="nav-item">
+                <a class="nav-link" href="#" title="Dark Mode" id="dark-mode-toggle"><i class="bi bi-moon fs-4"></i></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" title="Notifications"><i class="bi bi-bell fs-4"></i></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" title="Add"><i class="bi bi-plus fs-4"></i></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" title="Profile"><i class="bi bi-person-circle fs-4"></i></a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <!--Navbar ends-->
+      <div class="sidebar">
+        <a href="#" class="sidebar-item active" data-page="home">
+          <i class="bi bi-house"></i>
+        </a>
+  
+        <a href="#" class="sidebar-item" data-page="analytics">
+          <i class="bi bi-pie-chart"></i>
+        </a>
+  
+        <a href="#" class="sidebar-item" data-page="calendar">
+          <i class="bi bi-calendar-date"></i>
+        </a>
+  
+        <a href="#" class="sidebar-item" data-page="settings">
+          <i class="bi bi-gear"></i>
+        </a>
+      </div>
+      <!--sidebarends-->
+      <div class="main-content ">
+        <div class="main-container">
+          <div class="container my-5">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+              <h4 class="fw-bold" style="color: grey;">Projects</h4>
+              <h5 class="fw-bold mb-0" style="color: grey;">December,12</h5>
+            </div>
+            <div class="d-flex gap-5">
+              <div>
+                <h3 class="fw-bold text-dark mb-0">45</h3>
+                <small class="text-muted">In Progress ∘</small>
+              </div>
+              <div>
+                <h3 class="fw-bold text-dark mb-0">24</h3>
+                <small class="text-muted">Upcoming ∘</small>
+              </div>
+              <div>
+                <h3 class="fw-bold text-dark mb-0">62</h3>
+                <small class="text-muted">Total Projects</small>
+              </div>
+            </div>
+          </div>
+          <!--second part-->
+          <div class="container my-4">
+            <div class="row g-4">
+              <!-- Card 1 -->
+              <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm position-relative"
+                  style="background-color: #ffe4c4; border-radius: 20px;">
+                  <!-- 3 dots -->
+                  <div class="position-absolute top-0 end-0 p-3">
+                    <i class="bi bi-three-dots-vertical"></i>
+                  </div>
+                  <div class="card-body">
+                    <small class="text-muted">December 10, 2020</small>
+                    <h5 class="fw-bold mt-2 text-center">Web Designing</h5>
+                    <p class="text-muted mb-4 text-center">Prototyping</p>
+                    <hr style="border: 0; border-top: 1px solid #fff; opacity: .4;">
+                    <span class="badge rounded-pill bg-light text-danger fw-bold mt-2">2 Days Left</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Card 2 -->
+              <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm" style="background-color: #e6e6fa; border-radius: 20px;">
+                  <div class="position-absolute top-0 end-0 p-3">
+                    <i class="bi bi-three-dots-vertical"></i>
+                  </div>
+                  <div class="card-body">
+                    <small class="text-muted">December 10, 2020</small>
+                    <h5 class="fw-bold mt-2 text-center">Testing</h5>
+                    <p class="text-muted mb-4 text-center">Prototyping</p>
+                    <hr style="border: 0; border-top: 1px solid #fff; opacity: .4;">
+                    <span class="badge rounded-pill bg-light text-primary fw-bold">2 Days Left</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Card 3 -->
+              <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm" style="background-color: #b3ecff; border-radius: 20px;">
+                  <div class="position-absolute top-0 end-0 p-3">
+                    <i class="bi bi-three-dots-vertical"></i>
+                  </div>
+                  <div class="card-body">
+                    <small class="text-muted">December 10, 2020</small>
+                    <h5 class="fw-bold mt-2 text-center">Svg Animations</h5>
+                    <p class="text-muted mb-4 text-center">Prototyping</p>
+                    <hr style="border: 0; border-top: 1px solid #fff; opacity: .4;">
+                    <span class="badge rounded-pill bg-light text-info fw-bold">2 Days Left</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Card 4 -->
+              <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm" style="background-color: #ffc0cb; border-radius: 20px;">
+                  <div class="position-absolute top-0 end-0 p-3">
+                    <i class="bi bi-three-dots-vertical"></i>
+                  </div>
+                  <div class="card-body">
+                    <small class="text-muted">December 10, 2020</small>
+                    <h5 class="fw-bold mt-2 text-center">UI Development</h5>
+                    <p class="text-muted mb-4 text-center">Prototyping</p>
+                    <hr style="border: 0; border-top: 1px solid #fff; opacity: .4;">
+                    <span class="badge rounded-pill bg-light text-danger fw-bold">2 Days Left</span>
+                  </div>
+                </div>
+              </div>
+      
+              <!-- Card 5 -->
+              <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm" style="background-color: #ccffcc; border-radius: 20px;">
+                  <div class="position-absolute top-0 end-0 p-3">
+                    <i class="bi bi-three-dots-vertical"></i>
+                  </div>
+                  <div class="card-body">
+                    <small class="text-muted">December 10, 2020</small>
+                    <h5 class="fw-bold mt-2 text-center">Data Analysis</h5>
+                    <p class="text-muted mb-4 text-center">Prototyping</p>
+                    <hr style="border: 0; border-top: 1px solid #fff; opacity: .4;">
+                    <span class="badge rounded-pill bg-light text-success fw-bold">2 Days Left</span>
+                  </div>
+                </div>
+              </div>
+      
+              <!-- Card 6 -->
+              <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm" style="background-color: #d8baff; border-radius: 20px;">
+                  <div class="position-absolute top-0 end-0 p-3">
+                    <i class="bi bi-three-dots-vertical"></i>
+                  </div>
+                  <div class="card-body">
+                    <small class="text-muted">December 10, 2020</small>
+                    <h5 class="fw-bold mt-2 text-center">Web Designing</h5>
+                    <p class="text-muted mb-4 text-center">Prototyping</p>
+                    <hr style="border: 0; border-top: 1px solid #fff; opacity: .4;">
+                    <span class="badge rounded-pill bg-light text-primary fw-bold">2 Days Left</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+  </body>
+</html>

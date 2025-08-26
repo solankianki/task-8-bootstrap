@@ -1,0 +1,87 @@
+body {
+            background-color: #f5f7fb; /* Light bluish background */
+        }
+      .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1030;
+            height: 100px; /* Define navbar height */
+        }
+        .search-container {
+            position: relative;
+        }
+        .search-input {
+            padding-right: 30px; /* Space for button */
+            border-radius: 4px;
+        }
+        .search-btn {
+            position: absolute;
+            right: 0;
+            top: 0;
+            height: 100%;
+            border: none;
+            background: none;
+            cursor: pointer;
+        }
+        .sidebar {
+            position: fixed;
+            left: 0;
+            top: 80px;
+            width: 80px;
+            height: 100vh;
+            background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+            border-right: 1px solid #dee2e6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 0;
+            z-index: 1000;
+        }
+        
+        .sidebar-item {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: #495057;
+            text-decoration: none;
+        }
+        
+        .sidebar-item:first-child {
+            background-color: #212529;
+            color: white;
+        }
+        
+        .sidebar-item:hover {
+            background-color: #e9ecef;
+            color: #212529;
+            transform: scale(1.1);
+        }
+        
+        .sidebar-item.active:hover {
+            background-color: #495057;
+            transform: scale(1.1);
+        }
+        
+        .sidebar-item i {
+            font-size: 20px;
+        }
+        
+       .main-content {
+            margin-left: 80px; /* Space for sidebar */
+            margin-top: 100px; /* Space for navbar */       
+        }
+        .main-container {
+            background: #fff;
+            border-radius: 16px; /* visible now */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            padding: 30px;
+            margin: 20px;
+        }
